@@ -1,0 +1,60 @@
+import { ServiceCategory } from '@/types';
+
+export const categories: ServiceCategory[] = [
+  {
+    id: 'cat-laundry',
+    slug: 'laundry',
+    name: 'Booker Laundry',
+    tagline: 'Wash, dry and fold, picked up and delivered.',
+    status: 'available',
+    sortOrder: 1,
+  },
+  {
+    id: 'cat-home',
+    slug: 'home',
+    name: 'Booker Home',
+    tagline: 'Electricians, plumbers, handyman work and repairs.',
+    status: 'pilot',
+    sortOrder: 2,
+  },
+  {
+    id: 'cat-yard',
+    slug: 'yard',
+    name: 'Booker Yard',
+    tagline: 'Gardening, lawn care and yard cleanup.',
+    status: 'coming_soon',
+    sortOrder: 3,
+  },
+  {
+    id: 'cat-clean',
+    slug: 'clean',
+    name: 'Booker Clean',
+    tagline: 'House cleaning, deep cleaning and move in or out.',
+    status: 'coming_soon',
+    sortOrder: 4,
+  },
+  {
+    id: 'cat-move',
+    slug: 'move',
+    name: 'Booker Move',
+    tagline: 'Movers, deliveries and furniture collection.',
+    status: 'coming_soon',
+    sortOrder: 5,
+  },
+  {
+    id: 'cat-care',
+    slug: 'care',
+    name: 'Booker Care',
+    tagline: 'Babysitting, elder support, tutors and drivers.',
+    status: 'waitlist',
+    sortOrder: 6,
+  },
+  {
+    id: 'cat-business',
+    slug: 'business',
+    name: 'Booker Business',
+    tagline: 'Recurring commercial service contracts for businesses.',
+    status: 'enquiries_open',
+    sortOrder: 7,
+  },
+];

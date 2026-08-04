@@ -1,0 +1,58 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-display: 'Manrope', system-ui, sans-serif;
+  --font-body: 'Inter', system-ui, sans-serif;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+.focus-ring {
+  @apply outline-none focus-visible:ring-2 focus-visible:ring-booker-blue focus-visible:ring-offset-2 focus-visible:ring-offset-booker-white;
+}
+
+.card {
+  @apply bg-white rounded-card shadow-soft;
+}
+
+.badge-available {
+  @apply bg-booker-softgreen text-booker-green text-xs font-semibold px-2.5 py-1 rounded-full;
+}
+.badge-pilot {
+  @apply bg-amber-100 text-amber-800 text-xs font-semibold px-2.5 py-1 rounded-full;
+}
+.badge-coming-soon {
+  @apply bg-booker-softblue text-booker-grey text-xs font-semibold px-2.5 py-1 rounded-full;
+}
+.badge-waitlist {
+  @apply bg-slate-100 text-slate-600 text-xs font-semibold px-2.5 py-1 rounded-full;
+}
+.badge-demo {
+  @apply bg-booker-navy text-white text-[10px] font-semibold uppercase tracking-wide px-2 py-0.5 rounded-full;
+}
+
+.btn-primary {
+  @apply inline-flex items-center justify-center gap-2 rounded-full bg-booker-blue px-6 py-3 text-white font-semibold hover:bg-booker-navy transition-colors focus-ring;
+}
+.btn-red {
+  @apply inline-flex items-center justify-center gap-2 rounded-full bg-booker-red px-6 py-3 text-white font-semibold hover:opacity-90 transition-opacity focus-ring;
+}
+.btn-secondary {
+  @apply inline-flex items-center justify-center gap-2 rounded-full border-2 border-booker-navy px-6 py-3 text-booker-navy font-semibold hover:bg-booker-navy hover:text-white transition-colors focus-ring;
+}
+.btn-ghost {
+  @apply inline-flex items-center justify-center gap-2 rounded-full px-5 py-2.5 text-booker-navy font-medium hover:bg-booker-softblue transition-colors focus-ring;
+}
